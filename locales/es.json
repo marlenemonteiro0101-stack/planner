@@ -1,0 +1,26 @@
+
+{
+  "sidebar": {
+    "title": "Agenda 2026",
+    "planning": "Planificación",
+    "dashboard": "Dashboard",
+    "annual": "Anual",
+    "monthly": "Mensual",
+    "weekly": "Semanal",
+    "daily": "Diario",
+    "extras": "Extras",
+    "content": "Contenidos",
+    "reflection": "Reflexión",
+    "language": "Idioma",
+    "currency": "Moneda"
+  },
+  "dashboard": {
+    "patrimonyEvolution": "Evolución Patrimonial",
+    "savings": "Ahorros",
+    "investments": "Inversiones",
+    "expenseDistribution": "Distribución de Gastos (Mensual)",
+    "category": "Categoría",
+    "amount": "Valor",
+    "addExpense": "Añadir Gasto"
+  }
+}

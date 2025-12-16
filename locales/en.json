@@ -1,0 +1,26 @@
+
+{
+  "sidebar": {
+    "title": "Planner 2026",
+    "planning": "Planning",
+    "dashboard": "Dashboard",
+    "annual": "Annual",
+    "monthly": "Monthly",
+    "weekly": "Weekly",
+    "daily": "Daily",
+    "extras": "Extras",
+    "content": "Content",
+    "reflection": "Reflection",
+    "language": "Language",
+    "currency": "Currency"
+  },
+  "dashboard": {
+    "patrimonyEvolution": "Wealth Evolution",
+    "savings": "Savings",
+    "investments": "Investments",
+    "expenseDistribution": "Expense Distribution (Monthly)",
+    "category": "Category",
+    "amount": "Amount",
+    "addExpense": "Add Expense"
+  }
+}
